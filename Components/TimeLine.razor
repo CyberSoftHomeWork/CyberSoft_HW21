@@ -1,0 +1,16 @@
+<div class="timeLine">
+    <div class="info">
+        <h3 class="name">@Model.Name</h3>
+        <p class="sub">@Model.Pos</p>
+        <p class="desc">@Model.Desc</p>
+    </div>
+    <div class="time">
+        <p class="datetime">@Model.DateAndTime</p>
+    </div>
+</div>
+
+
+@code {
+    [Parameter]
+    public TimeLineItem? Model { set; get; }
+}

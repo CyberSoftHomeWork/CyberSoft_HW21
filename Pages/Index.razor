@@ -1,0 +1,79 @@
+﻿@page "/"
+
+@* <PageTitle>Index</PageTitle> *@
+<Nav />
+<div class="container">
+    <About />
+    <ExperiencePeriods id="experience" Model=@expi />
+    <ExperiencePeriods id="education" Model=@edu />
+    <Skills />
+    <Interests />
+    <Awards />
+</div>
+
+@code {
+
+
+    ExperiencePeriodsItem expi = new ExperiencePeriodsItem
+    {
+        Name = "Experience",
+        TimeLines = new List<TimeLineItem>{
+
+new TimeLineItem{
+Name = "Senior Web Developer",
+Pos = "Intelitec Solutions",
+Desc = "Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.",
+DateAndTime = "March 2013 - Present"
+},
+
+new TimeLineItem{
+Name = "Web Developer",
+Pos = "Intelitec Solutions",
+Desc = "Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.",
+DateAndTime = "December 2011 - March 2013"
+},
+
+new TimeLineItem{
+Name = "Junior Web Designer",
+Pos = "Shout! Media Productions",
+Desc = "Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators offline to maximise the long tail. Keeping your eye on the ball while performing a deep dive on the start-up mentality to derive convergence on cross-platform integration.",
+DateAndTime = "July 2010 - December 2011"
+},
+
+new TimeLineItem{
+Name = "Web Design Intern",
+Pos = "Shout! Media Productions",
+Desc = "Collaboratively administrate empowered markets via plug-and-play networks. Dynamically procrastinate B2C users after installed base benefits. Dramatically visualize customer directed convergence without revolutionary ROI.",
+DateAndTime = "September 2008 - June 2010"
+}
+
+}
+    };
+
+
+    ExperiencePeriodsItem edu = new ExperiencePeriodsItem
+    {
+
+        Name = "Education",
+        TimeLines = new List<TimeLineItem>{
+new TimeLineItem
+{
+Name = "University of Colorado Boulder",
+Pos = "Bachelor of Science",
+Desc = "Computer Science - Web Development Track \n GPA: 3.23",
+DateAndTime = "August 2006 - May 2010"
+},
+
+new TimeLineItem
+{
+Name = "James Buchanan High School",
+Pos = "BTechnology Magnet Program",
+Desc = "GPA: 3.56",
+DateAndTime = "August 2002 - May 2006"
+}
+}
+
+    }
+    ;
+
+}

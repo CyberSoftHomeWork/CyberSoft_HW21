@@ -1,0 +1,29 @@
+<nav class="navbar">
+    <a href="#" class="brand">
+        <span class="name">Clarence Taylor</span>
+        <span class="img">
+            <img src="assets/img/profile.jpg" alt="profile">
+        </span>
+    </a>
+    <button class="navbar-toggler" type="button" @onclick="ToggleMenu">
+        <span class="menu-ico"></span>
+    </button>
+    <div class="navbar-items  @(isOpen ? "show" : "")">
+        <ul>
+            <li><a href="#" @onclick="ToggleMenu">About</a></li>
+            <li><a href="#experience" @onclick="ToggleMenu">Experience</a></li>
+            <li><a href="#education" @onclick="ToggleMenu">Education</a></li>
+            <li><a href="#skills" @onclick="ToggleMenu">Skills</a></li>
+            <li><a href="#interests" @onclick="ToggleMenu">Interests</a></li>
+            <li><a href="#awards" @onclick="ToggleMenu">Awards</a></li>
+        </ul>
+    </div>
+</nav>
+
+@code {
+    bool isOpen = false;
+    void ToggleMenu()
+    {
+        isOpen = !isOpen;
+    }
+}

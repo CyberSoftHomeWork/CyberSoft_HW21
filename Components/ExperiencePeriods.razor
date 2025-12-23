@@ -1,0 +1,19 @@
+@using CyberSoftHW_21.Models
+
+<section class="experience" @attributes="AdditionalAttributes">
+    <div class="section-content">
+        <h2 class="epName">@Model.Name</h2>
+        @foreach (TimeLineItem tl in Model.TimeLines)
+        {
+            <TimeLine Model=@tl />
+        }
+    </div>
+    <hr />
+</section>
+
+@code {
+    [Parameter]
+    public ExperiencePeriodsItem Model { set; get; }
+    [Parameter(CaptureUnmatchedValues = true)]
+    public Dictionary<string, object>? AdditionalAttributes { get; set; }
+}

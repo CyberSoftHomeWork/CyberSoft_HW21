@@ -1,0 +1,145 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_21.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CyberSoftHW_21.aps7mx0cmn.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\css\\reset.css",
+      "PackagePath": "staticwebassets\\assets\\css\\reset.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\css\\styles.css",
+      "PackagePath": "staticwebassets\\assets\\css\\styles.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Black.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Black.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Black.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Black.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Bold.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Bold.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Bold.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Bold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraBold.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraBold.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraBold.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraBold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraLight.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraLight.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraLight.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-ExtraLight.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Light.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Light.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Light.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Medium.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Medium.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Medium.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Medium.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Regular.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Regular.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Regular.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Regular.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-SemiBold.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-SemiBold.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-SemiBold.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-SemiBold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Thin.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Thin.woff"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Thin.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Saira_Extra_Condensed\\SairaExtraCondensed-Thin.woff2"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\fonts\\stylesheet.css",
+      "PackagePath": "staticwebassets\\assets\\fonts\\stylesheet.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\check.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\check.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\cup.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\cup.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\fb-logo.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\fb-logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\github-logo.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\github-logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\in-logo.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\in-logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\menu-ico.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\menu-ico.svg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\profile.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\profile.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_21\\wwwroot\\assets\\img\\twitter-logo.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\twitter-logo.svg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSoftHW_21.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSoftHW_21.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.CyberSoftHW_21.props",
+      "PackagePath": "build\\CyberSoftHW_21.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.CyberSoftHW_21.props",
+      "PackagePath": "buildMultiTargeting\\CyberSoftHW_21.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.CyberSoftHW_21.props",
+      "PackagePath": "buildTransitive\\CyberSoftHW_21.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,38 @@
+section[b-iqhs6n5wl3] {
+    display: flex;
+    flex-direction: column;
+    padding-left: 272px;
+    min-height: 100vh;
+}
+
+.section-content[b-iqhs6n5wl3] {
+    padding: 94px 48px;
+    max-width: 1110px;
+
+    margin: auto 0;
+}
+
+.section-content .epName[b-iqhs6n5wl3] {
+    margin-bottom: 70px;
+    font-family: "Saira ExtraCondensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 4.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #343a40;
+    text-transform: uppercase;
+}
+
+section hr[b-iqhs6n5wl3] {
+    flex-shrink: 0;
+    width: 100%;
+}
+
+
+@media screen and (max-width:991.9999px) {
+    section[b-iqhs6n5wl3] {
+
+        padding-left: 0;
+    }
+
+
+}

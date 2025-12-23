@@ -1,0 +1,81 @@
+section[b-544bkzgm9o] {
+    display: flex;
+    flex-direction: column;
+    padding-left: 272px;
+    min-height: 100vh;
+}
+
+.section-content[b-544bkzgm9o] {
+    padding: 94px 48px;
+    max-width: 1110px;
+
+    margin: auto 0;
+}
+
+.section-content .head[b-544bkzgm9o] {
+    margin-bottom: 70px;
+    font-family: "Saira ExtraCondensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 4.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #343a40;
+    text-transform: uppercase;
+}
+
+.section-content .sub[b-544bkzgm9o] {
+    margin-top: 15px;
+    margin-bottom: 30px;
+    font-family: "Saira ExtraCondensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 2.4rem;
+    color: #6c757d;
+}
+
+.section-content .list-languages[b-544bkzgm9o] {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.section-content .list-languages li[b-544bkzgm9o] {
+    display: flex;
+    align-items: center;
+    /* căn giữa theo chiều dọc */
+    min-width: 40px;
+    max-width: 60px;
+    height: 72px;
+    margin-right: 25px;
+    flex: 0 0 auto;
+}
+
+
+
+.section-content .list-languages svg[b-544bkzgm9o] {
+    color: #6c757d;
+}
+
+.section-content .desc[b-544bkzgm9o] {
+    list-style-image: url("/assets/img/check.svg");
+}
+
+.section-content .desc li[b-544bkzgm9o] {
+    font-family: Muli, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #6c757d;
+}
+
+section hr[b-544bkzgm9o] {
+    flex-shrink: 0;
+    width: 100%;
+}
+
+@media screen and (max-width:991.9999px) {
+    section[b-544bkzgm9o] {
+
+        padding-left: 0;
+    }
+
+
+}
